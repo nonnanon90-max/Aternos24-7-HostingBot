@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
+    "ip": "severTHPTLyNhan.aternos.me",
+    "port": 47733,
     "version": "",
     "try-creative": false
   },
@@ -31,8 +31,9 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
-        "I like to play Minecraft!"
+        "Mày vô đây làm gì?",
+        "Có kc k?",
+        "Cm cứu t!!"
       ]
     },
     "chat-log": true,
